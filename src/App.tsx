@@ -25,7 +25,7 @@ import {
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeBeforeAfter, setActiveBeforeAfter] = useState(0);
+  const [activeBeforeAfter,_setActiveBeforeAfter] = useState(0);
 
   useEffect(() => {
     const handleScroll = () => {
